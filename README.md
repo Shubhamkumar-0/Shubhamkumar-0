@@ -33,7 +33,7 @@
 
 🌐 Frontend :- `HTML` `CSS` `Tailwind CSS` `React.js`
 
-⚙️ Backend :- `Node.js` `Express.js`
+⚙️ Backend :- `Node.js` `Express.js` `Django` `Asp.Net`
 
 🗄️ Database :- `MongoDB` `MySQL`
 
