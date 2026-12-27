@@ -12,54 +12,57 @@
   <a href="https://myportfolio-25a2.vercel.app/"><img src="./assets/links/portfolio.svg" alt="Portfolio" /></a>&nbsp; <a href="https://www.linkedin.com/in/shubham-kumar-692161217/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" /></a>&nbsp; <a href="https://www.youtube.com/@WhyCodeMrBean"><img src="./assets/links/youtube.svg" alt="YouTube" /></a>&nbsp; <a href="https://github.com/Shubhamkumar-0"><img src="./assets/links/github.svg" alt="GitHub" /></a>&nbsp; <a href="./assets/my%20cv.pdf"><img src="./assets/links/cv.svg" alt="View CV (PDF)" /></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/quote-light.svg" />
+  <img alt="Discipline beats motivation. Consistency builds greatness." src="./assets/quote-dark.svg" width="100%" />
+</picture>
+
 </div>
 
----
+## About me
 
-## ⚡ About & Focus
+I'm a **full-stack developer** from Nalanda, Bihar, pursuing a B.Tech in Computer Science and Engineering. I build web apps with simple interfaces and reliable APIs.
+
+### Current focus
+
+- **Development** ? Building MERN apps and learning how to design backends that scale.
+- **Interview prep** ? Practising data structures and algorithms for software engineering roles.
+- **Exploration** ? Learning cloud and DevOps fundamentals and experimenting with AI, machine learning and robotics.
+
+> **Off the keyboard** ? I play guitar, drums and caj?n, and write prose and shayari.
+
+## Tech stack
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>👋 About Me</h3>
-      <ul>
-        <li>B.Tech CSE student &amp; <strong>Full-Stack Developer</strong> from Nalanda, Bihar</li>
-        <li>Focused on crafting clean UIs backed by reliable, scalable APIs</li>
-        <li>Actively preparing for <strong>Software Engineering &amp; placement interviews</strong></li>
-        <li>Rebuilding every single day through discipline and consistency</li>
-      </ul>
+      <strong>Languages</strong>
+      <p><code>C++</code> <code>JavaScript</code> <code>Python</code> <code>Java</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎯 Current Focus</h3>
-      <ul>
-        <li>Mastering the <strong>MERN Stack</strong> &amp; backend architecture</li>
-        <li>Consistent <strong>DSA &amp; problem-solving</strong> practice</li>
-        <li>Learning <strong>Cloud Computing &amp; DevOps</strong> fundamentals</li>
-        <li>Exploring <strong>AI/ML &amp; Robotics</strong> while shipping real projects</li>
-      </ul>
+      <strong>Frontend</strong>
+      <p><code>HTML5</code> <code>CSS3</code> <code>Tailwind CSS</code> <code>React</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend</strong>
+      <p><code>Node.js</code> <code>Express.js</code> <code>Django</code> <code>ASP.NET</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Databases</strong>
+      <p><code>MongoDB</code> <code>MySQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>Tools</strong> &nbsp; <code>Git</code> <code>GitHub</code> <code>VS Code</code> <code>Postman</code> <code>Linux</code>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <sub><b>OFF THE KEYBOARD:</b> &nbsp; 🎸 Guitarist &nbsp;·&nbsp; 🥁 Drummer &nbsp;·&nbsp; 🪘 Cajón Player &nbsp;·&nbsp; ✍️ Part-time Writer &amp; Shayar</sub>
-</p>
-
----
-
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `C++` `JavaScript` `Python` `Java` |
-| **Frontend** | `HTML5` `CSS3` `Tailwind CSS` `React` |
-| **Backend** | `Node.js` `Express.js` `Django` `ASP.NET` |
-| **Databases** | `MongoDB` `MySQL` |
-| **Tools** | `Git` `GitHub` `VS Code` `Postman` `Linux` |
-
----
-
-## 🚀 Featured Projects
+## Featured projects
 
 <table>
   <tr>
@@ -95,14 +98,6 @@
 ---
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/quote-light.svg" />
-  <img alt="Discipline beats motivation. Consistency builds greatness." src="./assets/quote-dark.svg" width="100%" />
-</picture>
-
-<br />
 
 <sub>If you find my work useful or inspiring, consider leaving a ⭐ on my repositories!</sub>
 
