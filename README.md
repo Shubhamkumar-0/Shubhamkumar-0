@@ -21,13 +21,13 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <img src="./assets/about-light.svg" width="100%" alt="About me. Full-stack developer and B.Tech CSE student from Nalanda, Bihar. I build web apps from the interface to the API. In WHCODE, students can find notes by semester and calculate their CGPA. For Krikbuzz Live, I built a simulated T20 match with ball-by-ball scores, player stats and fan chat. Focused on MERN, scalable APIs, interview preparation, cloud, DevOps, AI, ML and robotics. I play guitar, drums and cajón, and write prose and shayari." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-clear-dark.svg" />
+  <img src="./assets/about-clear-light.svg" width="100%" alt="About me. Full-stack developer and B.Tech CSE student from Nalanda, Bihar. I build web apps from the interface to the API. In WHCODE, students can find notes by semester and calculate their CGPA. For Krikbuzz Live, I built a simulated T20 match with ball-by-ball scores, player stats and fan chat. Focused on MERN, scalable APIs, interview preparation, cloud, DevOps, AI, ML and robotics. I play guitar, drums and cajón, and write prose and shayari." />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" width="100%" alt="Tech stack. Languages - C++, JavaScript, Python, Java. Frontend - HTML5, CSS3, Tailwind CSS, React. Backend - Node.js, Express.js, Django, ASP.NET. Databases - MongoDB, MySQL. Tools - Git, GitHub, VS Code, Postman, Linux" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-clear-dark.svg" />
+  <img src="./assets/stack-clear-light.svg" width="100%" alt="Tech stack. Languages - C++, JavaScript, Python, Java. Frontend - HTML5, CSS3, Tailwind CSS, React. Backend - Node.js, Express.js, Django, ASP.NET. Databases - MongoDB, MySQL. Tools - Git, GitHub, VS Code, Postman, Linux" />
 </picture>
 
 ## Featured projects
