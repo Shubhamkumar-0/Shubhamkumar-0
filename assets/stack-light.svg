@@ -1,57 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 428" width="940" height="428" font-family="Arial, sans-serif">
-  <rect x="1" y="1" width="938" height="426" rx="20" fill="#f5f9ff" stroke="#d0deef"/>
-  <rect x="32" y="29" width="5" height="29" rx="2" fill="#006893"/>
-  <text x="52" y="54" fill="#101e35" font-size="31" font-weight="700">Tech stack</text>
-  <path transform="translate(34 93)" d="M8 6 2 12l6 6m8-12 6 6-6 6M14 3l-4 18" stroke="#006893" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="75" y="112" fill="#006893" font-size="21" font-weight="700">Languages</text>
-  <rect x="235" y="84" width="88" height="42" rx="11" fill="#e5eef9"/>
-  <text x="279" y="112" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">C++</text>
-  <rect x="335" y="84" width="146" height="42" rx="11" fill="#e5eef9"/>
-  <text x="408" y="112" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">JavaScript</text>
-  <rect x="493" y="84" width="102" height="42" rx="11" fill="#e5eef9"/>
-  <text x="544" y="112" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Python</text>
-  <rect x="607" y="84" width="88" height="42" rx="11" fill="#e5eef9"/>
-  <text x="651" y="112" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Java</text>
-  <rect x="32" y="139" width="876" height="1" rx="0" fill="#d0deef"/>
-  <path transform="translate(34 161)" d="M2 4h20v16H2zM2 9h20M8 9v11" stroke="#5048ad" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="75" y="180" fill="#5048ad" font-size="21" font-weight="700">Frontend</text>
-  <rect x="235" y="152" width="91" height="42" rx="11" fill="#e5eef9"/>
-  <text x="280.5" y="180" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">HTML5</text>
-  <rect x="338" y="152" width="88" height="42" rx="11" fill="#e5eef9"/>
-  <text x="382" y="180" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">CSS3</text>
-  <rect x="438" y="152" width="168" height="42" rx="11" fill="#e5eef9"/>
-  <text x="522" y="180" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Tailwind CSS</text>
-  <rect x="618" y="152" width="91" height="42" rx="11" fill="#e5eef9"/>
-  <text x="663.5" y="180" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">React</text>
-  <rect x="32" y="207" width="876" height="1" rx="0" fill="#d0deef"/>
-  <path transform="translate(34 229)" d="M2 3h20v7H2zM2 14h20v7H2zM6 6h1m-1 11h1" stroke="#00705d" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="75" y="248" fill="#00705d" font-size="21" font-weight="700">Backend</text>
-  <rect x="235" y="220" width="113" height="42" rx="11" fill="#e5eef9"/>
-  <text x="291.5" y="248" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Node.js</text>
-  <rect x="360" y="220" width="146" height="42" rx="11" fill="#e5eef9"/>
-  <text x="433" y="248" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Express.js</text>
-  <rect x="518" y="220" width="102" height="42" rx="11" fill="#e5eef9"/>
-  <text x="569" y="248" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Django</text>
-  <rect x="632" y="220" width="113" height="42" rx="11" fill="#e5eef9"/>
-  <text x="688.5" y="248" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">ASP.NET</text>
-  <rect x="32" y="275" width="876" height="1" rx="0" fill="#d0deef"/>
-  <path transform="translate(34 297)" d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12" stroke="#97530b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="75" y="316" fill="#97530b" font-size="21" font-weight="700">Databases</text>
-  <rect x="235" y="288" width="113" height="42" rx="11" fill="#e5eef9"/>
-  <text x="291.5" y="316" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">MongoDB</text>
-  <rect x="360" y="288" width="91" height="42" rx="11" fill="#e5eef9"/>
-  <text x="405.5" y="316" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">MySQL</text>
-  <rect x="32" y="343" width="876" height="1" rx="0" fill="#d0deef"/>
-  <path transform="translate(34 365)" d="M3 5l7 7-7 7m10 0h8" stroke="#963669" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="75" y="384" fill="#963669" font-size="21" font-weight="700">Tools</text>
-  <rect x="235" y="356" width="88" height="42" rx="11" fill="#e5eef9"/>
-  <text x="279" y="384" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Git</text>
-  <rect x="335" y="356" width="102" height="42" rx="11" fill="#e5eef9"/>
-  <text x="386" y="384" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">GitHub</text>
-  <rect x="449" y="356" width="113" height="42" rx="11" fill="#e5eef9"/>
-  <text x="505.5" y="384" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">VS Code</text>
-  <rect x="574" y="356" width="113" height="42" rx="11" fill="#e5eef9"/>
-  <text x="630.5" y="384" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Postman</text>
-  <rect x="699" y="356" width="91" height="42" rx="11" fill="#e5eef9"/>
-  <text x="744.5" y="384" text-anchor="middle" fill="#101e35" font-size="19" font-weight="bold">Linux</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" width="940" height="360" font-family="Arial, sans-serif">
+  <rect x="1" y="1" width="938" height="358" rx="16" fill="none" stroke="#d1d9e0"/>
+  <rect x="32" y="24" width="5" height="24" rx="2" fill="#006893"/>
+  <text x="52" y="45" fill="#101e35" font-size="27" font-weight="700">Tech stack</text>
+  <path transform="translate(34 77)" d="M8 6 2 12l6 6m8-12 6 6-6 6M14 3l-4 18" stroke="#006893" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="75" y="94" fill="#006893" font-size="18" font-weight="700">Languages</text>
+  <rect x="235" y="71" width="88" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="279" y="94" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">C++</text>
+  <rect x="335" y="71" width="146" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="408" y="94" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">JavaScript</text>
+  <rect x="493" y="71" width="102" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="544" y="94" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Python</text>
+  <rect x="607" y="71" width="88" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="651" y="94" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Java</text>
+  <rect x="32" y="117" width="876" height="1" rx="0" fill="#d1d9e0"/>
+  <path transform="translate(34 134)" d="M2 4h20v16H2zM2 9h20M8 9v11" stroke="#5048ad" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="75" y="151" fill="#5048ad" font-size="18" font-weight="700">Frontend</text>
+  <rect x="235" y="128" width="91" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="280.5" y="151" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">HTML5</text>
+  <rect x="338" y="128" width="88" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="382" y="151" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">CSS3</text>
+  <rect x="438" y="128" width="168" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="522" y="151" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Tailwind CSS</text>
+  <rect x="618" y="128" width="91" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="663.5" y="151" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">React</text>
+  <rect x="32" y="174" width="876" height="1" rx="0" fill="#d1d9e0"/>
+  <path transform="translate(34 191)" d="M2 3h20v7H2zM2 14h20v7H2zM6 6h1m-1 11h1" stroke="#00705d" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="75" y="208" fill="#00705d" font-size="18" font-weight="700">Backend</text>
+  <rect x="235" y="185" width="113" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="291.5" y="208" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Node.js</text>
+  <rect x="360" y="185" width="146" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="433" y="208" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Express.js</text>
+  <rect x="518" y="185" width="102" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="569" y="208" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Django</text>
+  <rect x="632" y="185" width="113" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="688.5" y="208" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">ASP.NET</text>
+  <rect x="32" y="231" width="876" height="1" rx="0" fill="#d1d9e0"/>
+  <path transform="translate(34 248)" d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12" stroke="#97530b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="75" y="265" fill="#97530b" font-size="18" font-weight="700">Databases</text>
+  <rect x="235" y="242" width="113" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="291.5" y="265" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">MongoDB</text>
+  <rect x="360" y="242" width="91" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="405.5" y="265" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">MySQL</text>
+  <rect x="32" y="288" width="876" height="1" rx="0" fill="#d1d9e0"/>
+  <path transform="translate(34 306)" d="M3 5l7 7-7 7m10 0h8" stroke="#963669" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="75" y="323" fill="#963669" font-size="18" font-weight="700">Tools</text>
+  <rect x="235" y="299" width="88" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="279" y="323" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Git</text>
+  <rect x="335" y="299" width="102" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="386" y="323" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">GitHub</text>
+  <rect x="449" y="299" width="113" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="505.5" y="323" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">VS Code</text>
+  <rect x="574" y="299" width="113" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="630.5" y="323" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Postman</text>
+  <rect x="699" y="299" width="91" height="35" rx="11" fill="#f0f1f3"/>
+  <text x="744.5" y="323" text-anchor="middle" fill="#101e35" font-size="17" font-weight="bold">Linux</text>
 </svg>

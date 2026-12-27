@@ -22,7 +22,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <img src="./assets/about-light.svg" width="100%" alt="About me. Full-stack developer and B.Tech CSE student from Nalanda, Bihar. Focused on MERN, scalable APIs, interview preparation, cloud, DevOps, AI, ML and robotics. I play guitar, drums and cajón, and write prose and shayari." />
+  <img src="./assets/about-light.svg" width="100%" alt="About me. Full-stack developer and B.Tech CSE student from Nalanda, Bihar. I build web apps from the interface to the API. In WHCODE, students can find notes by semester and calculate their CGPA. For Krikbuzz Live, I built a simulated T20 match with ball-by-ball scores, player stats and fan chat. Focused on MERN, scalable APIs, interview preparation, cloud, DevOps, AI, ML and robotics. I play guitar, drums and cajón, and write prose and shayari." />
 </picture>
 
 <picture>
