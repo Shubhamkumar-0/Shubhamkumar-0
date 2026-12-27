@@ -79,29 +79,41 @@
   <tr>
     <td width="50%" valign="top">
       <h3>📚 WHCODE Notes</h3>
-      <p><img src="https://img.shields.io/badge/Status-In_Progress-f59e0b?style=flat-square" alt="In Progress" /></p>
+      <p>🟠 <strong>In Progress</strong></p>
       <p>A notes-sharing platform designed to give students fast, well-organized study resources in one place.</p>
-      <p><a href="https://whcode-main.vercel.app/"><img src="https://img.shields.io/badge/Live_Preview-%E2%86%97-0f172a?style=flat-square" alt="Live Preview" /></a></p>
+      <p>
+        <a href="https://whcode-main.vercel.app/"><img src="https://img.shields.io/badge/Live_Preview_%E2%86%97-0F766E?style=for-the-badge" alt="Live Preview" /></a>
+        <a href="https://github.com/Shubhamkumar-0/Whcode-main"><img src="https://img.shields.io/badge/GitHub_Repo-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo" /></a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>🏏 Krikbuzz Live</h3>
-      <p><img src="https://img.shields.io/badge/Status-Live-10b981?style=flat-square" alt="Live" /></p>
+      <p>🟢 <strong>Live</strong></p>
       <p>Follow a simulated India vs Australia T20 match with ball-by-ball scores, player stats, and fan chat.</p>
-      <p><a href="https://krikbuzz-frontend-zwye.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-0f172a?style=flat-square" alt="Live Demo" /></a></p>
+      <p>
+        <a href="https://krikbuzz-frontend-zwye.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo_%E2%86%97-0F766E?style=for-the-badge" alt="Live Demo" /></a>
+        <a href="https://github.com/Shubhamkumar-0/krikbuzz-live"><img src="https://img.shields.io/badge/GitHub_Repo-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo" /></a>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🎓 E-Learning Platform</h3>
-      <p><img src="https://img.shields.io/badge/Status-Live-10b981?style=flat-square" alt="Live" /></p>
+      <p>🟢 <strong>Live</strong></p>
       <p>An online learning platform built to expand digital education accessibility for students in rural areas.</p>
-      <p><a href="https://class-project-swart.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-0f172a?style=flat-square" alt="Live Demo" /></a></p>
+      <p>
+        <a href="https://class-project-swart.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo_%E2%86%97-0F766E?style=for-the-badge" alt="Live Demo" /></a>
+        <a href="https://github.com/Shubhamkumar-0/Class-project-"><img src="https://img.shields.io/badge/GitHub_Repo-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo" /></a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Skill India Website</h3>
-      <p><img src="https://img.shields.io/badge/Status-Live-10b981?style=flat-square" alt="Live" /></p>
+      <p>🟢 <strong>Live</strong></p>
       <p>A responsive website showcasing Skill India initiatives with a clean, accessible, and modern UI.</p>
-      <p><a href="https://anuragag26.github.io/Skill-India-Website-demo/"><img src="https://img.shields.io/badge/Live_Demo-%E2%86%97-0f172a?style=flat-square" alt="Live Demo" /></a></p>
+      <p>
+        <a href="https://anuragag26.github.io/Skill-India-Website-demo/"><img src="https://img.shields.io/badge/Live_Demo_%E2%86%97-0F766E?style=for-the-badge" alt="Live Demo" /></a>
+        <a href="https://github.com/anuragag26/Skill-India-Website-demo"><img src="https://img.shields.io/badge/GitHub_Repo-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repo" /></a>
+      </p>
     </td>
   </tr>
 </table>
