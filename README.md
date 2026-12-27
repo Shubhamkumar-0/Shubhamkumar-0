@@ -20,47 +20,15 @@
 
 </div>
 
-## About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <img src="./assets/about-light.svg" width="100%" alt="About me. Full-stack developer and B.Tech CSE student from Nalanda, Bihar. Focused on MERN, scalable APIs, interview preparation, cloud, DevOps, AI, ML and robotics. I play guitar, drums and cajón, and write prose and shayari." />
+</picture>
 
-I'm a **full-stack developer** from Nalanda, Bihar, pursuing a B.Tech in Computer Science and Engineering. I build web apps with simple interfaces and reliable APIs.
-
-### Current focus
-
-- **Development** ? Building MERN apps and learning how to design backends that scale.
-- **Interview prep** ? Practising data structures and algorithms for software engineering roles.
-- **Exploration** ? Learning cloud and DevOps fundamentals and experimenting with AI, machine learning and robotics.
-
-> **Off the keyboard** ? I play guitar, drums and caj?n, and write prose and shayari.
-
-## Tech stack
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Languages</strong>
-      <p><code>C++</code> <code>JavaScript</code> <code>Python</code> <code>Java</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Frontend</strong>
-      <p><code>HTML5</code> <code>CSS3</code> <code>Tailwind CSS</code> <code>React</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Backend</strong>
-      <p><code>Node.js</code> <code>Express.js</code> <code>Django</code> <code>ASP.NET</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Databases</strong>
-      <p><code>MongoDB</code> <code>MySQL</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <strong>Tools</strong> &nbsp; <code>Git</code> <code>GitHub</code> <code>VS Code</code> <code>Postman</code> <code>Linux</code>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img src="./assets/stack-light.svg" width="100%" alt="Tech stack. Languages - C++, JavaScript, Python, Java. Frontend - HTML5, CSS3, Tailwind CSS, React. Backend - Node.js, Express.js, Django, ASP.NET. Databases - MongoDB, MySQL. Tools - Git, GitHub, VS Code, Postman, Linux" />
+</picture>
 
 ## Featured projects
 
@@ -99,6 +67,6 @@ I'm a **full-stack developer** from Nalanda, Bihar, pursuing a B.Tech in Compute
 
 <div align="center">
 
-<sub>If you find my work useful or inspiring, consider leaving a ⭐ on my repositories!</sub>
+<h3>⭐ If a project helped you, consider giving it a star on <a href="https://github.com/Shubhamkumar-0?tab=repositories">GitHub</a>.</h3>
 
 </div>

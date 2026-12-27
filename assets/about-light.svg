@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 427" width="940" height="427" font-family="Arial, sans-serif">
+  <rect x="1" y="1" width="938" height="425" rx="20" fill="#f5f9ff" stroke="#d0deef"/>
+  <rect x="32" y="29" width="5" height="29" rx="2" fill="#006893"/>
+  <text x="52" y="54" fill="#101e35" font-size="31" font-weight="700">About me</text>
+  <text x="32" y="99" fill="#101e35" font-size="23" font-weight="700">I'm a full-stack developer and B.Tech CSE student from Nalanda, Bihar.</text>
+  <text x="32" y="132" fill="#354964" font-size="21" font-weight="400">I build web apps with straightforward interfaces and reliable APIs.</text>
+  <text x="32" y="183" fill="#006893" font-size="22" font-weight="700">Current focus</text>
+  <rect x="198" y="175" width="708" height="1" rx="0" fill="#d0deef"/>
+  <rect x="34" y="216" width="9" height="9" rx="4" fill="#006893"/>
+  <text x="58" y="228" fill="#101e35" font-size="19" font-weight="700">Development</text>
+  <text x="227" y="228" fill="#354964" font-size="20" font-weight="400">Building MERN apps and learning to scale backend services.</text>
+  <rect x="34" y="260" width="9" height="9" rx="4" fill="#5048ad"/>
+  <text x="58" y="272" fill="#101e35" font-size="19" font-weight="700">Interview prep</text>
+  <text x="227" y="272" fill="#354964" font-size="20" font-weight="400">Solving data structure and algorithm problems for interviews.</text>
+  <rect x="34" y="304" width="9" height="9" rx="4" fill="#00705d"/>
+  <text x="58" y="316" fill="#101e35" font-size="19" font-weight="700">Exploration</text>
+  <text x="227" y="316" fill="#354964" font-size="20" font-weight="400">Learning cloud and DevOps, and exploring AI, ML and robotics.</text>
+  <rect x="20" y="345" width="900" height="62" rx="13" fill="#e5eef9"/>
+  <text x="36" y="383" fill="#00705d" font-size="19" font-weight="700">Off the keyboard</text>
+  <text x="227" y="383" fill="#101e35" font-size="20" font-weight="400">I play guitar, drums and cajón, and write prose and shayari.</text>
+</svg>
