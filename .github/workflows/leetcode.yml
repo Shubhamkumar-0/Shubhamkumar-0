@@ -1,0 +1,30 @@
+name: Refresh LeetCode activity
+on:
+  schedule:
+    - cron: '47 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --ignore-scripts --no-audit sharp@0.34.5
+      - name: Fetch public profile and render dashboard
+        run: |
+          node scripts/leetcode.mjs || { sleep 30; node scripts/leetcode.mjs; }
+      - name: Publish changed dashboard
+        run: |
+          git add assets/leetcode.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh LeetCode activity"
+          git push

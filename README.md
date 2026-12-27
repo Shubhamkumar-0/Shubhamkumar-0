@@ -63,6 +63,12 @@
   </tr>
 </table>
 
+## LeetCode activity
+
+<a href="https://leetcode.com/u/shubhamkumarhrt1/">
+  <img src="./assets/leetcode.svg" width="100%" alt="LeetCode progress, badges and daily submissions for shubhamkumarhrt1" />
+</a>
+
 ---
 
 <div align="center">
