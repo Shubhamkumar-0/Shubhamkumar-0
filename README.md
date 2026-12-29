@@ -9,7 +9,7 @@
 <br />
 
 <p>
-  <a href="https://myportfolio-25a2.vercel.app/"><img src="./assets/links/portfolio.svg" alt="Portfolio" /></a>&nbsp; <a href="https://www.linkedin.com/in/shubham-kumar-692161217/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" /></a>&nbsp; <a href="https://www.youtube.com/@WhyCodeMrBean"><img src="./assets/links/youtube.svg" alt="YouTube" /></a>&nbsp; <a href="https://github.com/Shubhamkumar-0"><img src="./assets/links/github.svg" alt="GitHub" /></a>&nbsp; <a href="./assets/my%20cv.pdf"><img src="./assets/links/cv.svg" alt="View CV (PDF)" /></a>
+  <a href="https://myportfolio-25a2.vercel.app/"><img src="./assets/links/portfolio.svg" alt="Portfolio" /></a>&nbsp; <a href="https://www.linkedin.com/in/shubham-kumar-692161217/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" /></a>&nbsp; <a href="https://www.youtube.com/@WhyCodeMrBean"><img src="./assets/links/youtube.svg" alt="YouTube" /></a>&nbsp; <a href="https://github.com/Shubhamkumar-0"><img src="./assets/links/github.svg" alt="GitHub" /></a>&nbsp; <a href="./assets/my%20cv.pdf"><img src="./assets/links/cv.svg" alt="View CV (PDF)" /></a>&nbsp; <a href="./assets/my%20cv.docx?raw=true"><img src="./assets/links/cv-word.svg" alt="Download CV (Word)" /></a>
 </p>
 
 <picture>
