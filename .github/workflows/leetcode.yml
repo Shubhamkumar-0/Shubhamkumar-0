@@ -22,7 +22,9 @@ jobs:
           node scripts/leetcode.mjs || { sleep 30; node scripts/leetcode.mjs; }
       - name: Publish changed dashboard
         run: |
-          git add assets/leetcode.svg
+          version=$(sha256sum assets/leetcode.svg | cut -c1-12)
+          sed -Ei "s|leetcode\.svg\?v=[0-9a-f]+|leetcode.svg?v=$version|g" README.md
+          git add assets/leetcode.svg README.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
