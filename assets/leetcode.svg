@@ -29,8 +29,6 @@
 <text x="532" y="181" font-size="21" fill="#f5f5f5" text-anchor="start" font-weight="600">50 Days Badge 2026</text>
 <text x="24" y="266" font-size="23" fill="#f5f5f5" text-anchor="start" font-weight="600">245 submissions in the past year</text>
 <text x="24" y="300" font-size="17" fill="#b5b5b8" text-anchor="start" font-weight="400">Active days   96       /       Longest streak   56 days</text>
-<rect x="24" y="390" width="14" height="14" rx="3" fill="#393939"/>
-<text x="24" y="462" font-size="15" fill="#b5b5b8" text-anchor="start" font-weight="400">Jan</text>
 <rect x="24" y="407" width="14" height="14" rx="3" fill="#393939"/>
 <rect x="24" y="424" width="14" height="14" rx="3" fill="#393939"/>
 <rect x="42" y="322" width="14" height="14" rx="3" fill="#393939"/>
@@ -406,4 +404,6 @@
 <rect x="960" y="356" width="14" height="14" rx="3" fill="#393939"/>
 <rect x="960" y="373" width="14" height="14" rx="3" fill="#393939"/>
 <rect x="960" y="390" width="14" height="14" rx="3" fill="#105c2d"/>
+<rect x="960" y="407" width="14" height="14" rx="3" fill="#393939"/>
+<text x="960" y="462" font-size="15" fill="#b5b5b8" text-anchor="start" font-weight="400">Jan</text>
 </svg>
