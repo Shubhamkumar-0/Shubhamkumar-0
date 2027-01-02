@@ -69,7 +69,7 @@
 ## LeetCode activity
 
 <a href="https://leetcode.com/u/shubhamkumarhrt1/">
-  <img src="./assets/leetcode.svg?v=711916ceae7c" width="100%" alt="LeetCode progress, badges and daily submissions for shubhamkumarhrt1" />
+  <img src="./assets/leetcode.svg?v=52787e4dd8da" width="100%" alt="LeetCode progress, badges and daily submissions for shubhamkumarhrt1" />
 </a>
 
 ---
